@@ -1,0 +1,14 @@
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\bin\Debug\net9.0\ZooApp.exe
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\bin\Debug\net9.0\ZooApp.deps.json
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\bin\Debug\net9.0\ZooApp.runtimeconfig.json
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\bin\Debug\net9.0\ZooApp.dll
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\bin\Debug\net9.0\ZooApp.pdb
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.AssemblyInfoInputs.cache
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.AssemblyInfo.cs
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.csproj.CoreCompileInputs.cache
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.dll
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\refint\ZooApp.dll
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.pdb
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ZooApp.genruntimeconfig.cache
+C:\Users\Filipp\RiderProjects\ZooApp\ZooApp\obj\Debug\net9.0\ref\ZooApp.dll
